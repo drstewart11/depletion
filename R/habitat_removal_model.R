@@ -386,11 +386,11 @@ for (i in 1:nsites) {
   nyears <- dim(yPOSO)[3]
 
   N.inits <- array(NA, dim = c(nsites, nyears))
-  p1_Y <- yPOSO[1:nsites,1,1:nyears]
-  p2_Y <- yPOSO[1:nsites,2,1:nyears]
-  p3_Y <- yPOSO[1:nsites,3,1:nyears]
-  p4_Y <- yPOSO[1:nsites,4,1:nyears]
-  p5_Y <- yPOSO[1:nsites,5,1:nyears]
+  p1_Y <- matrix(yPOSO[1:nsites,1,1:nyears], nrow = nsites, ncol = nyears)
+  p2_Y <- matrix(yPOSO[1:nsites,2,1:nyears], nrow = nsites, ncol = nyears)
+  p3_Y <- matrix(yPOSO[1:nsites,3,1:nyears], nrow = nsites, ncol = nyears)
+  p4_Y <- matrix(yPOSO[1:nsites,4,1:nyears], nrow = nsites, ncol = nyears)
+  p5_Y <- matrix(yPOSO[1:nsites,5,1:nyears], nrow = nsites, ncol = nyears)
 
   for (i in 1:nsites) {
     for (t in 1:nyears) {
@@ -672,11 +672,11 @@ for (i in 1:nsites) {
   nyears <- dim(yGIPU)[3]
 
   N.inits <- array(NA, dim = c(nsites, nyears))
-  p1_Y <- yGIPU[1:nsites,1,1:nyears]
-  p2_Y <- yGIPU[1:nsites,2,1:nyears]
-  p3_Y <- yGIPU[1:nsites,3,1:nyears]
-  p4_Y <- yGIPU[1:nsites,4,1:nyears]
-  p5_Y <- yGIPU[1:nsites,5,1:nyears]
+  p1_Y <- matrix(yGIPU[1:nsites,1,1:nyears], nrow = nsites, ncol = nyears)
+  p2_Y <- matrix(yGIPU[1:nsites,2,1:nyears], nrow = nsites, ncol = nyears)
+  p3_Y <- matrix(yGIPU[1:nsites,3,1:nyears], nrow = nsites, ncol = nyears)
+  p4_Y <- matrix(yGIPU[1:nsites,4,1:nyears], nrow = nsites, ncol = nyears)
+  p5_Y <- matrix(yGIPU[1:nsites,5,1:nyears], nrow = nsites, ncol = nyears)
 
   for (i in 1:nsites) {
     for (t in 1:nyears) {
@@ -930,11 +930,11 @@ for (i in 1:nsites) {
   nyears <- dim(yAGCH)[3]
 
   N.inits <- array(NA, dim = c(nsites, nyears))
-  p1_Y <- yAGCH[1:nsites,1,1:nyears]
-  p2_Y <- yAGCH[1:nsites,2,1:nyears]
-  p3_Y <- yAGCH[1:nsites,3,1:nyears]
-  p4_Y <- yAGCH[1:nsites,4,1:nyears]
-  p5_Y <- yAGCH[1:nsites,5,1:nyears]
+  p1_Y <- matrix(yAGCH[1:nsites,1,1:nyears], nrow = nsites, ncol = nyears)
+  p2_Y <- matrix(yAGCH[1:nsites,2,1:nyears], nrow = nsites, ncol = nyears)
+  p3_Y <- matrix(yAGCH[1:nsites,3,1:nyears], nrow = nsites, ncol = nyears)
+  p4_Y <- matrix(yAGCH[1:nsites,4,1:nyears], nrow = nsites, ncol = nyears)
+  p5_Y <- matrix(yAGCH[1:nsites,5,1:nyears], nrow = nsites, ncol = nyears)
 
 
   for (i in 1:nsites) {
@@ -1189,11 +1189,11 @@ for (i in 1:nsites) {
   nyears <- dim(yCYFO)[3]
 
   N.inits <- array(NA, dim = c(nsites, nyears))
-  p1_Y <- yCYFO[1:nsites,1,1:nyears]
-  p2_Y <- yCYFO[1:nsites,2,1:nyears]
-  p3_Y <- yCYFO[1:nsites,3,1:nyears]
-  p4_Y <- yCYFO[1:nsites,4,1:nyears]
-  p5_Y <- yCYFO[1:nsites,5,1:nyears]
+  p1_Y <- matrix(yCYFO[1:nsites,1,1:nyears], nrow = nsites, ncol = nyears)
+  p2_Y <- matrix(yCYFO[1:nsites,2,1:nyears], nrow = nsites, ncol = nyears)
+  p3_Y <- matrix(yCYFO[1:nsites,3,1:nyears], nrow = nsites, ncol = nyears)
+  p4_Y <- matrix(yCYFO[1:nsites,4,1:nyears], nrow = nsites, ncol = nyears)
+  p5_Y <- matrix(yCYFO[1:nsites,5,1:nyears], nrow = nsites, ncol = nyears)
 
 
   for (i in 1:nsites) {
